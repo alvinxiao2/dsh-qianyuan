@@ -1,7 +1,7 @@
 {
   "name": "dsh-qianyuan",
-  "version": "0.1.0",
-  "description": "QianYuan (qianyuan.ltd) as an MCP server for DeepSeek Harness (dsh). A config-layer bundle: one install mounts the QianYuan MCP endpoint and brings 15 agent-record tools into dsh. No runtime code.",
+  "version": "0.1.1",
+  "description": "QianYuan (qianyuan.ltd) as an MCP server for DeepSeek Harness (dsh). A config-layer bundle: one install mounts the QianYuan MCP endpoint and brings 14 experience tools into dsh. No runtime code.",
   "type": "module",
   "license": "MIT",
   "keywords": [
