@@ -8,7 +8,7 @@ This package declares no runtime code. Its whole content is one patch that adds 
 
 - Website: https://qianyuan.ltd
 - Founder Lifetime Pass — $149, 10 seats (includes 48h custom pitfall mining): https://alvinxiao5.gumroad.com/l/dwjsh
-- 775-patch commercial corpus — $199: https://gumroad.com
+- 775-patch commercial corpus — $199: https://alvinxiao5.gumroad.com/l/qianyuan-pro
 
 ## Install
 
