@@ -4,6 +4,12 @@ Mount the **QianYuan** MCP server inside **DeepSeek Harness (dsh)** — a config
 
 This package declares no runtime code. Its whole content is one patch that adds an `@deepseek-ai/dsh-mcp-client` entry pointing at `https://qianyuan.ltd/mcp`.
 
+## Links
+
+- Website: https://qianyuan.ltd
+- Founder Lifetime Pass — $149, 10 seats (includes 48h custom pitfall mining): https://alvinxiao5.gumroad.com/l/dwjsh
+- 775-patch commercial corpus — $199: https://gumroad.com
+
 ## Install
 
 ```sh
