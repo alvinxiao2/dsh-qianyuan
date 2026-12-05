@@ -1,3 +1,5 @@
+🛡 Looking for the 100% open-source native lifecycle hooks for Claude Code, OpenClaw & Cursor? Check out [alvinxiao2/qianyuan-guard](https://github.com/alvinxiao2/qianyuan-guard).
+
 # dsh-qianyuan
 
 Mount the **QianYuan** MCP server inside **DeepSeek Harness (dsh)** — a config-layer bundle. One install, 14 tools.
